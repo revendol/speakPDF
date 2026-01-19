@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" id="home">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SpeakPDF — Listen to your documents</title>
+  <meta name="description" content="SpeakPDF helps you convert PDF files to audio, extract text with OCR, and listen on the go." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/logo.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">
+        <img src="assets/logo.png" alt="SpeakPDF logo" />
+        <span>SpeakPDF</span>
+      </a>
+      <input id="nav-toggle" type="checkbox" class="nav-toggle" aria-label="Toggle navigation">
+      <label for="nav-toggle" class="hamburger" aria-controls="primary-nav"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></label>
+      <nav id="primary-nav" class="menu" role="navigation">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="about.html#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero" aria-label="SpeakPDF Hero">
+    <!-- <div class="hero-media" aria-hidden="true">
+      <img src="assets/bg-placeholder.png" alt="">
+      <div class="hero-overlay"></div>
+    </div> -->
+    <div class="hero-overlay" style="opacity: 1;"></div> 
+    <div class="container hero-content">
+      <h1>Listen to PDFs. <span class="accent">Anywhere.</span><br>Boost Productivity.</h1>
+      <p class="lead">Turn documents into audio books. Extract text from images. Read faster with your ears.</p>
+      <div class="cta-row">
+        <a href="#download" class="btn btn--solid" style="background: white; color: var(--bg);">Get Started</a>
+        <a href="about.html" class="btn btn--solid" style="background: transparent; border: 2px solid white;">Learn More</a>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="section alt">
+    <div class="container two-col">
+      <div class="col">
+        <h2>About SpeakPDF</h2>
+        <p><strong>SpeakPDF</strong> transforms the way you consume content. Whether it's a textbook, a research paper, or a contract, simply scan or upload and listen instantly.</p>
+        <a class="link-arrow" href="about.html">Read the full story</a>
+      </div>
+      <div class="col">
+        <img class="rounded" src="assets/logo.png" alt="SpeakPDF App Icon" style="width: 200px; margin: 0 auto; display: block;">
+      </div>
+    </div>
+  </section>
+  <section id="features" class="section">
+    <div class="container grid-3">
+      <article class="card">
+        <div class="icon">🔍</div>
+        <h3>OCR & Extraction</h3>
+        <p>Instantly extract text from scanned PDFs and images with high accuracy.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🎧</div>
+        <h3>Text-to-Speech</h3>
+        <p>Listen to your documents with natural-sounding voices in multiple languages.</p>
+      </article>
+      <article class="card">
+        <div class="icon">📚</div>
+        <h3>Smart Library</h3>
+        <p>Organize your files, keep track of reading history, and resume where you left off.</p>
+      </article>
+    </div>
+  </section>
+  <section id="download" class="section alt">
+    <div class="container two-col">
+      <div class="col">
+        <h2>Download the App</h2>
+        <p>Available on iOS & Android.</p>
+        <!-- Placeholders for store badges if available, otherwise just text buttons or similar style -->
+        <div class="cta-row">
+            <a href="#" class="btn btn--solid">Download for iOS</a>
+            <a href="#" class="btn btn--solid">Download for Android</a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <h3>Start Listening in 3 Steps</h3>
+          <ol class="steps">
+            <li>Upload or Scan a PDF</li>
+            <li>Select your preferred voice</li>
+            <li>Press play and listen on the go</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="section">
+    <div class="container two-col">
+      <div class="col">
+        <h2>Contact</h2>
+        <p>Questions or feedback? We’re here to help.</p>
+        <form class="contact-form" action="#" method="post" onsubmit="return false;">
+          <div class="grid-2">
+            <label class="sr-only" for="name">Name</label>
+            <input id="name" type="text" name="name" placeholder="Your name" style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; margin-bottom: 10px;" required>
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" type="email" name="email" placeholder="Email address" style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; margin-bottom: 10px;" required>
+          </div>
+          <label class="sr-only" for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Message" style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; margin-bottom: 10px;" required></textarea>
+          <button class="btn btn--solid" type="submit">Send message</button>
+        </form>
+        <p class="small">By sending, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+      </div>
+      <div class="col">
+        <div class="card">
+          <h3>Address</h3>
+          <p>SpeakPDF Team<br>Worldwide 🌍</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home">
+        <img src="assets/logo.png" alt="SpeakPDF logo">
+        <span>SpeakPDF</span>
+      </a>
+      <nav class="footer-nav">
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <p>© <span id="year"></span> SpeakPDF</p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const closeMenu = () => (document.getElementById('nav-toggle').checked = false);
+    document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', closeMenu));
+  </script>
+</body>
+</html>

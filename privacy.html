@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — SpeakPDF</title>
+    <meta name="description" content="How SpeakPDF collects, uses, and protects your data." />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/logo.png" />
+    <meta name="theme-color" content="#4f46e5">
+    <meta property="og:title" content="Privacy Policy — SpeakPDF">
+    <meta property="og:description" content="Your documents, your data. We keep it private and secure.">
+    <meta property="og:image" content="assets/logo.png">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="doc">
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html#home">
+                <img src="assets/logo.png" alt="SpeakPDF logo" />
+                <span>SpeakPDF</span>
+            </a>
+            <input id="nav-toggle" type="checkbox" class="nav-toggle" aria-label="Toggle navigation">
+            <label for="nav-toggle" class="hamburger" aria-controls="primary-nav"><span aria-hidden="true"></span><span
+                    aria-hidden="true"></span><span aria-hidden="true"></span></label>
+            <nav id="primary-nav" class="menu" role="navigation">
+                <a href="index.html#home">Home</a>
+                <a href="about.html">About</a>
+                <a href="index.html#features">Features</a>
+                <a href="index.html#download">Download</a>
+                <a href="privacy.html" aria-current="page">Privacy Policy</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="privacy-hero">
+        <div class="container">
+            <div class="privacy-hero-content">
+                <h1>Privacy Policy</h1>
+                <p>Your documents, your data. We keep it private and secure.</p>
+            </div>
+        </div>
+    </section>
+
+    <main class="section" role="main">
+        <div class="container narrow">
+            <p class="small muted">Last updated: 2026-01-19</p>
+
+            <nav class="doc-toc" aria-label="Table of contents">
+                <ol>
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#data-we-collect">Data We Collect</a></li>
+                    <li><a href="#how-we-use-data">How We Use Data</a></li>
+                    <li><a href="#sharing">Sharing</a></li>
+                    <li><a href="#retention">Data Retention</a></li>
+                    <li><a href="#rights">Your Rights</a></li>
+                    <li><a href="#security">Security</a></li>
+                    <li><a href="#children">Children</a></li>
+                    <li><a href="#changes">Changes to This Policy</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ol>
+            </nav>
+
+            <h2 id="overview">Overview</h2>
+            <p><strong>SpeakPDF</strong> respects your privacy and is committed to protecting your personal data. We are
+                designed to process files locally whenever possible.</p>
+
+            <h2 id="data-we-collect">Data We Collect</h2>
+            <ul>
+                <li><strong>PDF Files & Text:</strong> Your documents are processed to extract text. This processing
+                    happens locally on your device in most cases.</li>
+                <li><strong>Crash Data (optional):</strong> We may collect anonymous crash reports to fix bugs.</li>
+                <li><strong>Usage Data:</strong> Basic usage statistics (e.g., feature popularity) to improve the app.
+                </li>
+            </ul>
+
+            <h2 id="how-we-use-data">How We Use Data</h2>
+            <ul>
+                <li>Provide the core text-to-speech functionality.</li>
+                <li>Improve text extraction accuracy.</li>
+                <li>Ensure application stability.</li>
+            </ul>
+            <p>We do <strong>not</strong> sell your personal data or your document contents.</p>
+
+            <h2 id="sharing">Sharing</h2>
+            <p>We generally do not share your data. System logs might be shared with platform providers (Google/Apple)
+                for diagnostic purposes only.</p>
+
+            <h2 id="retention">Data Retention</h2>
+            <p>We do not store your PDF files on our servers. They remain on your device. You are in control of your
+                local storage.</p>
+
+            <h2 id="rights">Your Rights</h2>
+            <p>You have the right to delete your data by simply deleting the app or clearing its storage. If you have
+                questions, contact us at <a href="mailto:support@speakpdf.app">support@speakpdf.app</a>.</p>
+
+            <h2 id="security">Security</h2>
+            <p>We rely on the security of your device's operating system to protect your local files.</p>
+
+            <h2 id="children">Children</h2>
+            <p>The app is not directed to children under 13.</p>
+
+            <h2 id="changes">Changes to This Policy</h2>
+            <p>We may update this policy. Check back for changes.</p>
+
+            <h2 id="contact">Contact</h2>
+            <p>Email <a href="mailto:support@speakpdf.app">support@speakpdf.app</a></p>
+
+            <p><a class="link-arrow" href="index.html">← Back to Home</a></p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> SpeakPDF</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const closeMenu = () => (document.getElementById('nav-toggle').checked = false);
+        document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', closeMenu));
+    </script>
+</body>
+
+</html>
